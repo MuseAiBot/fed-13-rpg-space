@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use fed-13-rpg-space, please cite it as below."
+type: software
+title: fed-13-rpg-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backup snapshot of the FED-13 RPG Muse space (dark fantasy MMORPG-style RPG, thirteen worlds). Saved Dec 10, 2026."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/fed-13-rpg-space"
+url: "https://museaibot.github.io/fed-13-rpg-space/"
+license: MIT
+keywords:
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
+  - museaichat
+  - museaicodes
+  - museaimeta
+  - museaimodel

@@ -1,5 +1,7 @@
 # FED-13 RPG
 
+![fed-13-rpg-space](assets/hero.svg)
+
 Backup snapshot of the Muse space **FED-13 RPG** (slug `fed-13-rpg`), saved Dec 10, 2026.
 
 Dark fantasy MMORPG-style RPG: thirteen worlds, five battle systems, Bondkin, Monster Bank, and the Saltquay story arc. v135 was live at snapshot time.
