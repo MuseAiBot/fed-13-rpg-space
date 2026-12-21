@@ -1,3 +1,5 @@
+> Status: BACKUP SNAPSHOT, saved Dec 10, 2026 unless README says otherwise. Not live canonical.
+
 # FED:XIII (FED-13 RPG) — Space Backup Snapshot
 
 Backup snapshot repository for FED:XIII (FED-13 Survival RPG). Aliases FED-13, FED:XIII, FED13RPG are same game. FED-XIV was legacy wiki host name, not sequel.
